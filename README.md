@@ -1,0 +1,1 @@
+The goal (or method) is to treat the estimated coefficients from a Generalized Additive Model (GAM) as time-varying functions, and then model their temporal evolution using Functional Time Series (FTS) techniques.
